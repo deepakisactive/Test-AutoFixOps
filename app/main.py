@@ -3,11 +3,11 @@ def calculate_total(price, quantity):
     if price < 0 or quantity < 0:
         raise ValueError("Price and quantity must be non-negative")
 
-    return price * quantity
+    # return price * quantity
 
 
-# def is_valid_quantity(quantity):
-#     return quantity >= 0
+def is_valid_quantity(quantity):
+    return quantity >= 0
 
 
 def calculate_discount(price, discount_percent):
