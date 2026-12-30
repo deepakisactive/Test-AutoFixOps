@@ -9,7 +9,7 @@ from app.main import (
 
 
 def test_calculate_total():
-    assert calculate_total(100, 2) == 200
+    asser calculate_total(100, 2) == 200
 
 
 def test_negative_price_is_rejected():
