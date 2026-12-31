@@ -20,4 +20,4 @@ def calculate_discount(price, discount_percent):
 
 
 if __name__ == "__main__":
-    print(calculate_total(100, 2;
+    print(calculate_total(100, 2))
